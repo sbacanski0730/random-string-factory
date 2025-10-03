@@ -1,0 +1,21 @@
+@hostname=localhost
+@port=8080
+@url = {{hostname}}:{{port}}
+
+### Create new permutation
+POST http://{{url}}/api/generate-strings
+Content-Type: application/json
+
+{
+  "characters": "abcd",
+  "min": "2",
+  "max": "3",
+  "combinations": 4
+}
+
+### return info about currently running operations on server
+GET http://{{url}}/api/currently-running-operations/
+
+### Return new set of permutations
+@id = 99a88139-eca1-46b5-a96b-7a64b7404520
+GET http://{{url}}/api/return-generated-strings/{{id}}

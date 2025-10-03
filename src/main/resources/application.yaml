@@ -1,0 +1,20 @@
+spring: 
+    application: 
+        name: rsf-random-string-factory
+    data:
+        redis:
+            host: ${DB_HOST}
+            port: ${DB_PORT}
+            username: ${DB_USERNAME}
+            password: ${DB_PASSWORD}
+            timeout: 60000
+            database: 0
+    config:
+        import: ./.env.properties
+
+# server:
+#     port: 9193
+    # servlet:
+        # context-path: "/api/v1" 
+# api:
+#     prefix: "/api/v1"
